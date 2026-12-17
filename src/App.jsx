@@ -12,6 +12,9 @@ export default function App() {
   const [dark, setDark] = useState(() => localStorage.getItem("cefr-theme") === "dark");
   const [lang, setLang] = useState(() => localStorage.getItem("cefr-lang") || "uz");
   const [profileOpen, setProfileOpen] = useState(false);
+  const [profile, setProfile] = useState(() => {
+    try { return JSON.parse(localStorage.getItem("cefr-profile") || "null"); } catch { return null; }
+  });
   const [scores, setScores] = useState(() => {
     try { return JSON.parse(localStorage.getItem("cefr-scores") || "{}"); } catch { return {}; }
   });
@@ -22,6 +25,10 @@ export default function App() {
   }, [dark]);
   useEffect(() => { localStorage.setItem("cefr-lang", lang); }, [lang]);
   useEffect(() => { localStorage.setItem("cefr-scores", JSON.stringify(scores)); }, [scores]);
+  useEffect(() => {
+    if (profile) localStorage.setItem("cefr-profile", JSON.stringify(profile));
+    else localStorage.removeItem("cefr-profile");
+  }, [profile]);
 
   const addResult = (level, average) => setScores((prev) => ({ ...prev, [`${level} Mock`]: average }));
 
@@ -32,10 +39,10 @@ export default function App() {
         {active === "about" && <AboutBooks setActive={setActive} />}
         {active === "videos" && <VideoCourses setActive={setActive} />}
         {active === "quiz" && <QuizEngine />}
-        {active === "mock" && <MockGuide />}
+        {active === "mock" && <MockGuide lang={lang} />}
         {active === "exam" && <ExamSimulator onResult={addResult} />}
       </div>
-      <ProfileModal open={profileOpen} onClose={() => setProfileOpen(false)} scores={scores} />
+      <ProfileModal open={profileOpen} onClose={() => setProfileOpen(false)} scores={scores} profile={profile} onSave={setProfile} lang={lang} />
     </div>
   );
 }

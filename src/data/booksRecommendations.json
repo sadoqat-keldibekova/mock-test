@@ -1,0 +1,221 @@
+[
+  {
+    "id": 1,
+    "title": "English Grammar in Use",
+    "author": "Raymond Murphy",
+    "level": "A2-C1",
+    "category": "Grammar",
+    "description": "Ingliz tili grammatikasini mustaqil o'rganish uchun mashhur qo'llanma. Unda grammatik qoidalar tushuntiriladi va mavzular bo'yicha amaliy mashqlar beriladi.",
+    "recommendedFor": [
+      "Grammatika bilimlarini mustahkamlashni istaganlar",
+      "A2-B1 darajadagi o'quvchilar",
+      "B2 va undan yuqori darajaga tayyorlanayotganlar",
+      "Mustaqil ravishda ingliz tilini o'rganayotganlar"
+    ],
+    "notRecommendedFor": [
+      "Ingliz tilini mutlaqo noldan boshlayotganlar"
+    ],
+    "prerequisites": "Asosiy ingliz tili grammatikasi va sodda gap tuzishni bilish.",
+    "learningOutcomes": [
+      "Grammatik qoidalarni tushunish",
+      "Zamonlardan to'g'ri foydalanish",
+      "Murakkab gaplar tuzish",
+      "Grammatik xatolarni kamaytirish"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Destination B1",
+    "author": "Malcolm Mann & Steve Taylore-Knowles",
+    "level": "B1",
+    "category": "Grammar and Vocabulary",
+    "description": "B1 darajadagi o'quvchilar uchun grammatika va lug'at boyligini rivojlantiruvchi qo'llanma. Mavzular va mashqlar orqali ingliz tilidagi bilimlarni mustahkamlaydi.",
+    "recommendedFor": [
+      "A2 darajadan B1 darajaga o'tayotganlar",
+      "B1 darajasini mustahkamlashni istaganlar",
+      "CEFR imtihoniga tayyorlanayotganlar",
+      "Grammatika va vocabulary ustida ishlayotganlar"
+    ],
+    "notRecommendedFor": [
+      "Ingliz tilini mutlaqo boshlang'ich darajada o'rganayotganlar"
+    ],
+    "prerequisites": "A2 darajadagi asosiy grammatika va lug'at boyligi.",
+    "learningOutcomes": [
+      "B1 grammatikasini o'zlashtirish",
+      "Yangi so'zlarni o'rganish",
+      "Word formation bilan ishlash",
+      "Test ishlash ko'nikmasini rivojlantirish"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Destination B2",
+    "author": "Malcolm Mann & Steve Taylore-Knowles",
+    "level": "B2",
+    "category": "Grammar and Vocabulary",
+    "description": "B2 darajaga chiqishni maqsad qilgan o'quvchilar uchun grammatika va vocabulary bo'yicha tizimli mashqlar to'plami.",
+    "recommendedFor": [
+      "B1 darajadagi o'quvchilar",
+      "B2 CEFR imtihoniga tayyorlanayotganlar",
+      "Murakkab grammatikani o'rganmoqchi bo'lganlar",
+      "Lug'at boyligini kengaytirishni istaganlar"
+    ],
+    "notRecommendedFor": [
+      "A1-A2 darajadagi boshlang'ich o'quvchilar"
+    ],
+    "prerequisites": "B1 darajadagi grammatika va yetarli lug'at boyligi.",
+    "learningOutcomes": [
+      "B2 grammatikasini o'rganish",
+      "Murakkab gaplar tuzish",
+      "Sinonim va iboralarni o'zlashtirish",
+      "CEFR B2 imtihoniga tayyorgarlik"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Destination C1 & C2",
+    "author": "Malcolm Mann",
+    "level": "C1-C2",
+    "category": "Advanced Grammar and Vocabulary",
+    "description": "Yuqori darajadagi ingliz tili bilimlarini rivojlantirishga mo'ljallangan qo'llanma. Murakkab grammatika va kengaytirilgan vocabulary mashqlarini o'z ichiga oladi.",
+    "recommendedFor": [
+      "B2 darajani egallagan o'quvchilar",
+      "C1 darajaga tayyorlanayotganlar",
+      "Advanced English bilimiga ega bo'lishni istaganlar",
+      "Akademik ingliz tilini rivojlantiruvchilar"
+    ],
+    "notRecommendedFor": [
+      "A1-B1 darajadagi o'quvchilar"
+    ],
+    "prerequisites": "Mustahkam B2 darajadagi ingliz tili bilimi.",
+    "learningOutcomes": [
+      "Murakkab grammatikani o'zlashtirish",
+      "Advanced vocabulary rivojlantirish",
+      "Akademik so'zlardan foydalanish",
+      "C1-C2 darajadagi testlarga tayyorlanish"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Oxford Word Skills",
+    "author": "Ruth Gairns & Stuart Redman",
+    "level": "A1-C1",
+    "category": "Vocabulary",
+    "description": "Ingliz tilidagi lug'at boyligini bosqichma-bosqich oshirish uchun yaratilgan qo'llanma. Kundalik hayot, ta'lim, ish va boshqa mavzulardagi so'zlarni o'rganishga yordam beradi.",
+    "recommendedFor": [
+      "Yangi so'zlarni o'rganmoqchi bo'lganlar",
+      "Speaking ko'nikmasini yaxshilamoqchi bo'lganlar",
+      "Vocabulary bilimini kengaytirishni istaganlar",
+      "A1-C1 darajalarda lug'at ustida ishlayotganlar"
+    ],
+    "notRecommendedFor": [
+      "Faqat grammatika o'rganishni maqsad qilganlar"
+    ],
+    "prerequisites": "Tanlangan kitob darajasiga mos boshlang'ich ingliz tili bilimi.",
+    "learningOutcomes": [
+      "Kundalik so'zlarni o'rganish",
+      "Mavzular bo'yicha vocabulary rivojlantirish",
+      "So'zlarni gaplarda ishlatish",
+      "Speaking va Writing ko'nikmalarini boyitish"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Official CEFR Multilevel Tests",
+    "author": "CEFR Practice Team",
+    "level": "B1-C1",
+    "category": "Exam Preparation",
+    "description": "CEFR Multilevel imtihoniga tayyorlanish va bilim darajasini sinab ko'rish uchun testlar to'plami.",
+    "recommendedFor": [
+      "B1 darajadagi o'quvchilar",
+      "B2 sertifikat olishni maqsad qilganlar",
+      "C1 darajaga tayyorlanayotganlar",
+      "Imtihon formatiga moslashmoqchi bo'lganlar"
+    ],
+    "notRecommendedFor": [
+      "Ingliz tilini noldan boshlayotganlar",
+      "Grammatika asoslarini hali o'rganmaganlar"
+    ],
+    "prerequisites": "Kamida B1 darajadagi ingliz tili bilimi.",
+    "learningOutcomes": [
+      "Imtihon formatini o'rganish",
+      "Test ishlash tezligini oshirish",
+      "Bilim darajasini tekshirish",
+      "Imtihonga tayyorgarlik strategiyasini rivojlantirish"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Basic Grammar in Use",
+    "author": "Raymond Murphy",
+    "level": "A1-A2",
+    "category": "Basic Grammar",
+    "description": "Ingliz tilini boshlang'ich darajada o'rganayotganlar uchun sodda va tushunarli grammatika qo'llanmasi. Asosiy grammatik mavzularni misollar va mashqlar orqali tushuntiradi.",
+    "recommendedFor": [
+      "Ingliz tilini endi o'rganayotganlar",
+      "A1 darajadagi o'quvchilar",
+      "A2 darajaga chiqmoqchi bo'lganlar",
+      "Grammatika asoslarini qayta o'rganmoqchi bo'lganlar"
+    ],
+    "notRecommendedFor": [
+      "B2-C1 darajadagi ilg'or o'quvchilar"
+    ],
+    "prerequisites": "Maxsus oldingi bilim talab qilinmaydi.",
+    "learningOutcomes": [
+      "Present Simple va Present Continuous",
+      "Past va Future zamonlari asoslari",
+      "Articles va prepositions",
+      "Sodda gaplar tuzish",
+      "Savol va inkor gaplar yaratish"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "English Vocabulary in Use Elementary",
+    "author": "Michael McCarthy & Felicity O'Dell",
+    "level": "A1-A2",
+    "category": "Basic Vocabulary",
+    "description": "Boshlang'ich darajadagi o'quvchilar uchun kundalik hayotda ishlatiladigan inglizcha so'z va iboralarni o'rgatuvchi qo'llanma.",
+    "recommendedFor": [
+      "Ingliz tilini endi boshlaganlar",
+      "A1-A2 darajadagi o'quvchilar",
+      "Kundalik suhbat uchun so'zlarni o'rganmoqchi bo'lganlar",
+      "Vocabulary asoslarini mustahkamlashni istaganlar"
+    ],
+    "notRecommendedFor": [
+      "Advanced vocabulary o'rganishni maqsad qilganlar"
+    ],
+    "prerequisites": "Maxsus oldingi bilim talab qilinmaydi.",
+    "learningOutcomes": [
+      "Kundalik hayotga oid so'zlarni o'rganish",
+      "Oila va ish mavzularidagi vocabulary",
+      "Oddiy iboralardan foydalanish",
+      "So'zlarni to'g'ri talaffuz qilish"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Cambridge Grammar for IELTS",
+    "author": "Diane Hopkins & Pauline Cullen",
+    "level": "B1-C1",
+    "category": "IELTS Grammar",
+    "description": "IELTS imtihonida kerak bo'ladigan grammatik bilimlarni rivojlantirishga mo'ljallangan qo'llanma. Akademik ingliz tili va imtihon topshiriqlariga mos grammatik mashqlarni o'z ichiga oladi.",
+    "recommendedFor": [
+      "B1 darajadagi o'quvchilar",
+      "IELTS imtihoniga tayyorlanayotganlar",
+      "IELTS Writing natijasini yaxshilamoqchi bo'lganlar",
+      "B2-C1 grammatik bilimlarini rivojlantiruvchilar"
+    ],
+    "notRecommendedFor": [
+      "Ingliz tilini mutlaqo noldan boshlayotganlar"
+    ],
+    "prerequisites": "Asosiy ingliz tili grammatikasi va gap tuzish ko'nikmasi.",
+    "learningOutcomes": [
+      "IELTS Writing uchun grammatika",
+      "Murakkab gaplar tuzish",
+      "Akademik uslubni rivojlantirish",
+      "Grammatik xatolarni kamaytirish",
+      "IELTS topshiriqlarida grammatikadan foydalanish"
+    ]
+  }
+]

@@ -25,6 +25,42 @@ export async function findOpenLibraryCover(title) {
   }
 }
 
+export function getArchiveSearchUrl(title, isbn) {
+  const query = title ? `title:"${title}"` : `isbn:${isbn || ""}`;
+  return `https://archive.org/search.php?query=${encodeURIComponent(query)}`;
+}
+
+export async function findArchivePdfUrl(title, isbn) {
+  const fallbackUrl = getArchiveSearchUrl(title, isbn);
+  if (!title) return fallbackUrl;
+
+  try {
+    const searchUrl = `https://archive.org/advancedsearch.php?q=${encodeURIComponent(`title:"${title}"`)}&fl[]=identifier&fl[]=title&rows=20&page=1&output=json`;
+    const response = await fetch(searchUrl);
+    if (!response.ok) throw new Error(`Archive search failed (${response.status})`);
+
+    const data = await response.json();
+    const candidates = data.response?.docs || [];
+    for (const candidate of candidates) {
+      if (!candidate.identifier) continue;
+      const metadataResponse = await fetch(`https://archive.org/metadata/${encodeURIComponent(candidate.identifier)}`);
+      if (!metadataResponse.ok) continue;
+      const metadata = await metadataResponse.json();
+      const pdf = metadata.files?.find((file) =>
+        file.name?.toLowerCase().endsWith(".pdf") &&
+        (file.format === "Text PDF" || file.source === "original")
+      );
+      if (pdf) {
+        return `https://archive.org/download/${encodeURIComponent(candidate.identifier)}/${encodeURIComponent(pdf.name)}`;
+      }
+    }
+  } catch {
+    return fallbackUrl;
+  }
+
+  return fallbackUrl;
+}
+
 export function getBookCoverFallback(title, author) {
   const safeTitle = (title || "English Book").replace(/[<>&"]/g, "");
   const safeAuthor = (author || "").replace(/[<>&"]/g, "");
